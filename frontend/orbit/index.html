@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TZ Orbit - Autonomous Academic Research and Intelligence Platform" />
+  <meta name="application-name" content="TZ Orbit" />
+  <meta name="theme-color" content="#030711" />
+  <link rel="icon" type="image/svg+xml" href="/orbit/tz-orbit-favicon.svg" />
+  <title>TZ Orbit</title>
+  <link rel="stylesheet" href="/orbit/styles.css" />
+  <link rel="stylesheet" href="/orbit/integration.css" />
+  <link rel="stylesheet" href="/orbit/account.css" />
+  <link rel="stylesheet" href="/orbit/launch.css" />
+  <script src="/orbit/profile.js" defer></script>
+</head>
+<body>
+  <!-- Continuous Space Starfield -->
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <!-- Glowing Planetary Horizon (Landing Scene) -->
+  <div id="planetary-horizon" class="planetary-horizon" aria-hidden="true">
+    <div class="planet-atmosphere"></div>
+    <div class="planet-sphere">
+      <div class="planet-highlight"></div>
+    </div>
+  </div>
+
+  <!-- Minimal Top Navigation -->
+  <header id="top-nav" class="top-nav">
+    <a href="#" id="brand-home" class="nav-brand" aria-label="TZ Orbit Home">
+      <span class="brand-icon" aria-hidden="true">
+        <img src="/orbit/tz-orbit-icon.svg" alt="" width="28" height="28" />
+      </span>
+      <span class="brand-text">TZ<span class="brand-accent"> Orbit</span></span>
+    </a>
+
+    <nav class="nav-links orbit-segmented" aria-label="Primary">
+      <button type="button" id="nav-research" class="nav-link active">New Research</button>
+      <span class="nav-sep" aria-hidden="true">·</span>
+      <button type="button" id="nav-intelligence" class="nav-link">Archive</button>
+      <button type="button" id="nav-settings" class="nav-link">Settings</button>
+    </nav>
+
+    <div id="status-indicator" class="nav-status" aria-live="polite">
+      <span class="status-dot"></span>
+      <span id="status-label">Online</span>
+      <div class="orbit-guest-actions">
+        <a href="/auth/login">Sign In</a>
+        <a href="/auth/register">Create Account</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main id="app-stage" class="app-stage">
+    <!-- SCREEN 1: LANDING SCENE -->
+    <section id="landing-screen" class="screen landing-screen is-active" aria-label="Research launch">
+      <div class="landing-center">
+        <div class="kicker-pill anim-item" data-delay="250">
+          <span class="kicker-star" aria-hidden="true">✦</span>
+          <span>Autonomous research engine</span>
+        </div>
+
+        <h1 class="hero-title anim-item" data-delay="400">Intelligence without limits.</h1>
+        <p class="hero-italic anim-item" data-delay="550">Discover the unknown.</p>
+
+        <p class="hero-subtitle anim-item" data-delay="700">
+          Autonomous AI that researches, evaluates and connects knowledge.<br />
+          One question. A world of possibilities.
+        </p>
+        <p class="orbit-guest-note">
+          Start researching. No account required.<br />
+          Guest research is temporary. Download important reports before you leave.
+          <a href="/auth/login">Sign in to save your research and access it from any device.</a>
+        </p>
+
+        <!-- Integrated White Search Terminal Overlapping Planetary Horizon -->
+        <form id="research-form" class="search-terminal anim-item" data-delay="850" novalidate>
+          <div class="terminal-input-wrap">
+            <label for="topic-input" class="sr-only">Research topic</label>
+            <input
+              id="topic-input"
+              name="topic"
+              type="text"
+              autocomplete="off"
+              maxlength="500"
+              placeholder="What would you like to discover?"
+              aria-label="Research topic"
+            />
+          </div>
+
+          <div class="terminal-footer">
+            <div class="terminal-tech">
+              <button type="button" id="research-options" class="attachment-control" aria-haspopup="dialog">
+                <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="m7.5 10.8 5-5a3 3 0 0 1 4.2 4.2l-6.5 6.5a4.5 4.5 0 0 1-6.4-6.4l6.3-6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                <span>Add files</span><span id="document-count" class="document-count" hidden>0</span>
+              </button>
+              <input id="document-upload" type="file" accept=".txt,.md,.pdf,.docx" multiple hidden />
+            </div>
+            <button id="research-submit" type="submit" class="research-btn">
+              <span>Research</span>
+              <span aria-hidden="true">↑</span>
+            </button>
+          </div>
+        </form>
+        <p class="research-brief" aria-label="Research settings">
+          Write a <span class="brief-control"><button type="button" class="brief-trigger" data-brief="mode" aria-haspopup="listbox" aria-expanded="false">quick summary</button><span class="brief-menu" role="listbox" aria-label="Research type" hidden></span></span>
+          from <span class="brief-control"><button type="button" class="brief-trigger" data-brief="source" aria-haspopup="listbox" aria-expanded="false">the web</button><span class="brief-menu" role="listbox" aria-label="Research sources" hidden></span></span>
+          in an <span class="brief-control"><button type="button" class="brief-trigger" data-brief="tone" aria-haspopup="listbox" aria-expanded="false">objective</button><span class="brief-menu" role="listbox" aria-label="Writing tone" hidden></span></span>
+          tone, reading <span class="brief-control"><button type="button" class="brief-trigger" data-brief="preference" aria-haspopup="listbox" aria-expanded="false">any website</button><span class="brief-menu" role="listbox" aria-label="Source preference" hidden></span></span>.
+        </p>
+        <label id="domain-control" class="domain-control" hidden for="domain-input">Include these public domains
+          <input id="domain-input" type="text" inputmode="url" autocomplete="off" placeholder="nature.com, nasa.gov" />
+        </label>
+        <p id="mode-description" class="sr-only" aria-live="polite">Fast answers and focused research.</p>
+
+        <p id="form-error" class="form-error" role="alert" aria-live="assertive"></p>
+
+        <!-- Feature Pills Over Planet Atmospheric Glow -->
+        <div class="feature-pills anim-item" data-delay="1050">
+          <span class="feature-pill">
+            <span class="pill-diamond" aria-hidden="true">◈</span> Research agent
+          </span>
+          <span class="feature-pill">
+            <span class="pill-diamond" aria-hidden="true">◈</span> Evidence engine
+          </span>
+          <span class="feature-pill">
+            <span class="pill-diamond" aria-hidden="true">◈</span> Report writer
+          </span>
+        </div>
+
+        <!-- Technology Stack Labels -->
+        
+      </div>
+    </section>
+
+    <!-- SCREEN 2 & 3: ACTIVE RESEARCH & COMPLETION STAGE -->
+    <section id="research-stage" class="screen research-stage" aria-label="Active research" hidden>
+      <!-- Active Research Heading -->
+      <div id="active-heading" class="active-heading">
+        <div class="network-kicker">ORBIT RESEARCH MISSION</div>
+        <h2 class="research-heading">Exploring the unknown</h2>
+      </div>
+
+      <!-- Central Dotted Holographic Globe Canvas -->
+      <div id="globe-wrap" class="globe-wrap">
+        <div class="globe-halo" aria-hidden="true"></div>
+        <canvas id="globe-canvas" aria-label="Rotating dotted holographic globe"></canvas>
+      </div>
+
+      <!-- Overlapping Bottom Telemetry Card -->
+      <div id="telemetry-card" class="telemetry-card" aria-live="polite">
+        <div class="telemetry-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>LIVE AGENT ACTIVITY</span>
+        </div>
+        <div id="live-events" class="live-events" aria-live="off" hidden></div>
+        <div id="telemetry-action" class="telemetry-action">Planning research questions</div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="telemetry-meta">
+          <span id="telemetry-step">Initializing</span>
+          <span id="telemetry-coverage">Waiting for backend</span><button type="button" id="cancel-research" class="secondary-pill-btn" disabled>Stop Research</button>
+        </div>
+      </div>
+
+      <details id="live-detail" class="live-detail"><summary>Research plan &amp; activity</summary><div id="workflow-stages" aria-label="Observed research stages"></div><div id="live-plan"></div><ol id="live-activity"></ol><button id="live-draft" type="button" class="secondary-pill-btn">Read live draft</button></details>
+      <!-- Centered Completion / Partial / Interrupted Card -->
+      <div id="completion-card" class="completion-card" hidden aria-live="polite">
+        <div id="completion-status" class="completion-status">✓ RESEARCH COMPLETE</div>
+        <h2 id="completion-title" class="completion-title">Intelligence report ready.</h2>
+        <p id="completion-summary" class="completion-summary">Waiting for backend · 0 steps · 0 sources</p>
+        <p id="completion-error-detail" class="completion-error-detail" hidden></p>
+        <details id="completion-troubleshooting" hidden>
+          <summary>Troubleshooting details</summary>
+          <p>Research reference <code id="completion-reference"></code></p>
+        </details>
+
+        <div class="completion-actions">
+          <button type="button" class="secondary-pill-btn" data-export="pdf">Download PDF</button>
+          <button type="button" class="secondary-pill-btn" data-export="docx">Download Word</button>
+          <button id="retry-research-btn" type="button" class="primary-pill-btn" hidden>
+            Retry research
+          </button>
+          <button id="new-research-btn" type="button" class="primary-pill-btn">
+            New research
+          </button>
+          <button id="view-report-btn" type="button" class="secondary-pill-btn">
+            View Full Report
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: FINAL RESEARCH REPORT INTERFACE -->
+    <section id="report-screen" class="screen report-screen" aria-label="Research report" hidden>
+      <div class="report-shell"><button id="sidebar-toggle" type="button" aria-expanded="true" aria-controls="workspace-sidebar" class="sidebar-toggle" aria-label="Collapse or expand workspace navigation"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 4v16m5-12-3 4 3 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><aside id="workspace-sidebar" class="workspace-sidebar" aria-label="Intelligence workspace navigation"><button type="button" id="sidebar-new" class="primary-pill-btn">+ New Research</button>        <div class="report-tabs" role="tablist" aria-label="Report sections">
+          <button type="button" class="report-tab" role="tab" aria-selected="false" data-tab="summary"><span aria-hidden="true">01</span> Overview</button>
+          <button type="button" class="report-tab is-active" role="tab" aria-selected="true" data-tab="report"><span aria-hidden="true">02</span> Full Report</button>
+          <button type="button" class="report-tab" role="tab" aria-selected="false" data-tab="analytics"><span aria-hidden="true">03</span> Figures</button>
+          <button type="button" class="report-tab" role="tab" aria-selected="false" data-tab="findings"><span aria-hidden="true">04</span> Research Plan</button>
+          <button type="button" class="report-tab" role="tab" aria-selected="false" data-tab="sources"><span aria-hidden="true">05</span> Sources</button>
+          <button type="button" class="report-tab" role="tab" aria-selected="false" data-tab="activity"><span aria-hidden="true">06</span> Agent Activity</button>
+        </div>
+<h3 class="outline-label">Report outline</h3><nav id="report-outline" aria-label="Report outline"></nav></aside>
+        <div class="report-topbar">
+          <div>
+            <div class="report-kicker">RESEARCH SESSION / INTELLIGENCE REPORT</div>
+            <h1 id="report-topic" class="report-topic"></h1><p id="workspace-meta" class="workspace-meta"></p>
+          </div>
+          <div class="report-topbar-actions"><button id="workspace-stop" type="button" class="secondary-pill-btn" hidden>Stop Research</button><button id="workspace-live" type="button" class="secondary-pill-btn" hidden>Live globe</button><button id="toggle-reader" type="button" class="secondary-pill-btn">Light reading</button><button id="toggle-assistant" type="button" class="secondary-pill-btn" aria-expanded="true">Orbit Assistant</button><button id="open-lens" type="button" class="secondary-pill-btn">Orbit Lens</button>
+            <details id="export-menu" class="export-menu"><summary class="secondary-pill-btn">Export Report</summary><div class="export-options">
+              <button type="button" class="secondary-pill-btn" data-export="pdf">PDF document</button>
+              <button type="button" class="secondary-pill-btn" data-export="docx">Word document</button>
+              <button id="download-report-btn" type="button" class="secondary-pill-btn">Markdown</button>
+            </div></details><button id="continue-research" type="button" class="secondary-pill-btn" hidden>Continue Research</button>
+
+          </div>
+        </div>
+
+        <div id="report-banner" class="report-banner" role="status"></div>
+
+        <!-- Actual Execution Statistics -->
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-label">Words</div><div id="stat-findings" class="stat-value">0</div></div>
+          <div class="stat-card">
+            <div class="stat-label">Status</div>
+            <div id="stat-coverage" class="stat-value">0%</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Events</div>
+            <div id="stat-steps" class="stat-value">0 / 10</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Sources</div>
+            <div id="stat-sources" class="stat-value">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Mode</div>
+            <div id="stat-retries" class="stat-value">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Duration</div>
+            <div id="stat-duration" class="stat-value">0s</div>
+          </div>
+        </div>
+
+        <!-- Report Navigation Tabs -->
+
+        <div class="report-panels"><div id="panel-summary" class="report-panel markdown-body" role="tabpanel" hidden></div>
+          <div id="panel-analytics" class="report-panel markdown-body" role="tabpanel" hidden></div>
+          <div id="panel-report" class="report-panel is-active" role="tabpanel">
+            <article id="report-markdown" class="markdown-body"></article>
+          </div>
+
+          <div id="panel-findings" class="report-panel" role="tabpanel" hidden>
+            <label class="evidence-search" for="evidence-search">Search evidence<input id="evidence-search" type="search" placeholder="Find a claim, question or source"></label><p id="evidence-empty" hidden>No matching evidence. Try a different search.</p><div id="findings-list" class="findings-list"></div>
+          </div>
+
+          <div id="panel-activity" class="report-panel" role="tabpanel" hidden>
+            <div id="activity-list" class="activity-list"></div>
+          </div>
+
+          <div id="panel-sources" class="report-panel" role="tabpanel" hidden>
+            <ol id="sources-list" class="sources-list"></ol>
+          </div>
+        </div>
+      </div>
+      <aside id="assistant-panel" class="assistant-panel" aria-label="Orbit Lens and Assistant">
+        <div class="assistant-tabs"><button type="button" data-side="sources" aria-pressed="true">Orbit Lens</button><button type="button" data-side="chat" aria-pressed="false">Orbit Assistant</button><button type="button" id="close-assistant" aria-label="Close sources and assistant panel">×</button></div>
+        <div id="side-sources"></div>
+        <div id="side-chat" hidden>
+          <header class="assistant-heading"><span id="assistant-emblem" class="assistant-emblem" aria-hidden="true"></span><div><h3>Orbit Assistant</h3><p>Your report, in conversation.</p></div><details id="assistant-overflow" class="assistant-overflow"><summary id="assistant-menu-trigger" aria-label="Conversation options" title="Conversation options"></summary><div class="assistant-overflow-menu"><button type="button" id="clear-chat">Clear conversation</button></div></details></header>
+          <div id="assistant-conversation" class="assistant-conversation" tabindex="0" aria-label="Conversation"><div id="assistant-suggestions" class="assistant-suggestions"></div><div id="chat-messages" aria-live="polite" aria-relevant="additions text"></div></div>
+          <form id="chat-form" novalidate><label for="chat-input" class="sr-only">Ask about this report</label><textarea id="chat-input" rows="1" maxlength="4000" placeholder="Ask about this report..."></textarea><div id="chat-composer-actions" class="chat-composer-actions"><span class="composer-hint">Shift + Enter for a new line</span><button id="chat-retry" type="button" class="chat-retry" hidden>Retry</button><button id="chat-stop" class="chat-stop" type="button" hidden>Stop</button><button id="chat-send" class="chat-send icon-control" type="submit" aria-label="Send message">Send</button></div><p id="chat-status" role="status"></p></form>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+
+  <dialog id="utility-dialog" class="utility-dialog"><div class="dialog-header"><h2 id="dialog-title"></h2><button id="dialog-close" class="secondary-pill-btn" type="button">Close</button></div><div id="dialog-body"></div></dialog>
+  <div id="nexus-notifications" class="nexus-notifications" role="region" aria-label="Notifications" aria-live="polite"></div>
+  <dialog id="figure-viewer" class="figure-viewer" aria-label="Figure viewer"><button type="button" id="figure-close" class="viewer-close" aria-label="Close figure viewer">×</button><button type="button" id="figure-previous" class="viewer-previous" aria-label="Previous figure">‹</button><figure><img id="viewer-image" alt="" /><figcaption id="viewer-caption"></figcaption><a id="viewer-source" target="_blank" rel="noopener noreferrer"></a><a id="viewer-download" download>Download image</a></figure><button type="button" id="figure-next" class="viewer-next" aria-label="Next figure">›</button><button type="button" id="figure-zoom-out" class="viewer-zoom-out" aria-label="Zoom out">−</button><button type="button" id="figure-zoom-in" class="viewer-zoom-in" aria-label="Zoom in">+</button></dialog>
+  <script src="/site/vendor/js/showdown.min.js"></script>
+  <script src="/site/vendor/js/purify.min.js"></script>
+  <script src="/orbit/account.js"></script>
+  <script src="/orbit/app.js"></script>
+  <script src="/orbit/mission.js"></script>
+  <script src="/orbit/workspace.js"></script>
+  <script src="/orbit/academic.js"></script>
+</body>
+</html>

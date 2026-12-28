@@ -1,0 +1,100 @@
+# Local service configuration and private workspaces
+.env
+.env.*
+!.env.example
+.envrc
+/.mcp.json
+/orbit_mcp.json
+/nexus_mcp.json
+secrets/
+credentials/
+backups/
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519
+id_rsa
+id_ecdsa
+.migration/
+test-results/
+data/
+/refrence/
+
+#Ignore Virtual Env
+env/
+venv/
+.venv/
+
+# Other Environments
+ENV/
+env.bak/
+venv.bak/
+
+#Ignore generated outputs
+outputs/
+!frontend/nextjs/app/outputs/
+*.lock
+dist/
+gpt_researcher.egg-info/
+
+#Ignore my local docs
+my-docs/
+
+#Ignore pycache
+**/__pycache__/
+
+#Ignore mypy cache
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+node_modules
+.idea
+.DS_Store
+.docusaurus
+build
+docs/build
+
+.vscode/launch.json
+.langgraph-data/
+.next/
+package-lock.json
+!frontend/nextjs/package-lock.json
+
+#Vim swp files
+*.swp
+
+# Log files
+logs/
+*.orig
+*.log
+server_log.txt
+
+#Cursor Rules
+.cursorrules
+CURSOR_RULES.md
+/.claude/worktrees/
+/.history
+
+# Maintainer-local triage notes and editor settings :-)
+/.triage/
+/ISSUE_BACKLOG.md
+/PR_pr_*.md
+.vscode/settings.json
+
+# Local context filter benchmark inputs (scraped pages)
+/evals/context_filter/runs/
+
+# Local test, backup and database artifacts
+.coverage
+htmlcov/
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+service-account*.json
+
+# User uploads and exports are never release source
+uploads/
+exports/

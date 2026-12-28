@@ -1,0 +1,11 @@
+# Local PDF fallback; the upstream exporter is still attempted first.
+reportlab>=4.4,<6
+
+# Supabase Auth REST / verified JWTs; no separate frontend framework.
+httpx>=0.27,<1
+PyJWT[crypto]>=2.10,<3
+Pillow>=13,<14
+
+# Provider adapters used by the launcher and the optional configured fallback.
+langchain-google-genai==4.5.4
+langchain-groq==1.2.1

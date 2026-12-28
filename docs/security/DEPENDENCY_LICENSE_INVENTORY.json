@@ -1,0 +1,1150 @@
+{
+  "basis": "Installed distribution metadata for pinned production packages; declaration inventory, not a legal compatibility opinion. Full dependency licenses remain in installed distributions.",
+  "packages": [
+    {
+      "name": "aiofiles",
+      "pinned_version": "25.1.0",
+      "metadata_version": "25.1.0",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "pinned_version": "2.7.1",
+      "metadata_version": "2.7.1",
+      "declared_license": "OSI Approved :: Python Software Foundation License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "aiohttp",
+      "pinned_version": "3.14.5",
+      "metadata_version": "3.14.5",
+      "declared_license": "Apache-2.0 AND MIT",
+      "license_files": [
+        "LICENSE.txt",
+        "vendor/llhttp/LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "aiosignal",
+      "pinned_version": "1.4.0",
+      "metadata_version": "1.4.0",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "annotated-doc",
+      "pinned_version": "0.0.7",
+      "metadata_version": "0.0.7",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "annotated-types",
+      "pinned_version": "0.8.0",
+      "metadata_version": "0.8.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "anyio",
+      "pinned_version": "4.16.0",
+      "metadata_version": "4.16.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "arxiv",
+      "pinned_version": "4.1.1",
+      "metadata_version": "4.1.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "attrs",
+      "pinned_version": "26.1.0",
+      "metadata_version": "26.1.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "beautifulsoup4",
+      "pinned_version": "4.15.0",
+      "metadata_version": "4.15.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "brotli",
+      "pinned_version": "1.2.1",
+      "metadata_version": "1.2.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "certifi",
+      "pinned_version": "2026.11.20",
+      "metadata_version": "2026.11.20",
+      "declared_license": "OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "cffi",
+      "pinned_version": "2.1.1",
+      "metadata_version": "2.1.1",
+      "declared_license": "MIT-0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "charset-normalizer",
+      "pinned_version": "3.5.3",
+      "metadata_version": "3.5.3",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "click",
+      "pinned_version": "8.5.1",
+      "metadata_version": "8.5.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "colorama",
+      "pinned_version": "0.4.6",
+      "metadata_version": "0.4.6",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "cryptography",
+      "pinned_version": "51.0.1",
+      "metadata_version": "51.0.1",
+      "declared_license": "Apache-2.0 OR BSD-3-Clause",
+      "license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "ddgs",
+      "pinned_version": "9.16.1",
+      "metadata_version": "9.16.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "distro",
+      "pinned_version": "1.9.0",
+      "metadata_version": "1.9.0",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "fastapi",
+      "pinned_version": "0.166.0",
+      "metadata_version": "0.166.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "filetype",
+      "pinned_version": "1.2.0",
+      "metadata_version": "1.2.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "frozenlist",
+      "pinned_version": "1.8.0",
+      "metadata_version": "1.8.0",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "google-auth",
+      "pinned_version": "2.63.4",
+      "metadata_version": "2.63.4",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "google-genai",
+      "pinned_version": "3.9.0",
+      "metadata_version": "3.9.0",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "groq",
+      "pinned_version": "1.7.0",
+      "metadata_version": "1.7.0",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "h11",
+      "pinned_version": "0.16.0",
+      "metadata_version": "0.16.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "htmldocx",
+      "pinned_version": "0.0.6",
+      "metadata_version": "0.0.6",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "httpcore2",
+      "pinned_version": "2.18.1",
+      "metadata_version": "2.18.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "httpcore",
+      "pinned_version": "1.0.9",
+      "metadata_version": "1.0.9",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "httpx-sse",
+      "pinned_version": "0.4.3",
+      "metadata_version": "0.4.3",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "httpx2",
+      "pinned_version": "2.18.1",
+      "metadata_version": "2.18.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "httpx",
+      "pinned_version": "0.29.0",
+      "metadata_version": "0.29.0",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "idna",
+      "pinned_version": "3.21",
+      "metadata_version": "3.21",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jinja2",
+      "pinned_version": "3.1.6",
+      "metadata_version": "3.1.6",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jiter",
+      "pinned_version": "0.19.0",
+      "metadata_version": "0.19.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "json-repair",
+      "pinned_version": "0.64.10",
+      "metadata_version": "0.64.10",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "json5",
+      "pinned_version": "0.17.3",
+      "metadata_version": "0.17.3",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jsonpatch",
+      "pinned_version": "1.48",
+      "metadata_version": "1.48",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jsonpointer",
+      "pinned_version": "3.12",
+      "metadata_version": "3.12",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.txt",
+        "AUTHORS"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jsonschema-specifications",
+      "pinned_version": "2025.9.1",
+      "metadata_version": "2025.9.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "COPYING"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "jsonschema",
+      "pinned_version": "4.26.0",
+      "metadata_version": "4.26.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "COPYING"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-classic",
+      "pinned_version": "1.1.0",
+      "metadata_version": "1.1.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-community",
+      "pinned_version": "0.4.2",
+      "metadata_version": "0.4.2",
+      "declared_license": "MIT",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-core",
+      "pinned_version": "1.9.3",
+      "metadata_version": "1.9.3",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-google-genai",
+      "pinned_version": "4.5.4",
+      "metadata_version": "4.5.4",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-groq",
+      "pinned_version": "1.2.1",
+      "metadata_version": "1.2.1",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-mcp-adapters",
+      "pinned_version": "0.3.0",
+      "metadata_version": "0.3.0",
+      "declared_license": "MIT",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-openai",
+      "pinned_version": "1.8.8",
+      "metadata_version": "1.8.8",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-protocol",
+      "pinned_version": "0.0.22",
+      "metadata_version": "0.0.22",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain-text-splitters",
+      "pinned_version": "1.2.0",
+      "metadata_version": "1.2.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langchain",
+      "pinned_version": "1.5.3",
+      "metadata_version": "1.5.3",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "pinned_version": "4.3.2",
+      "metadata_version": "4.3.2",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "pinned_version": "1.1.3",
+      "metadata_version": "1.1.3",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langgraph-sdk",
+      "pinned_version": "0.4.15",
+      "metadata_version": "0.4.15",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langgraph",
+      "pinned_version": "1.3.1",
+      "metadata_version": "1.3.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "langsmith",
+      "pinned_version": "0.16.10",
+      "metadata_version": "0.16.10",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "loguru",
+      "pinned_version": "0.8.0",
+      "metadata_version": "0.8.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "lxml",
+      "pinned_version": "6.2.1",
+      "metadata_version": "6.2.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.txt",
+        "LICENSES.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "markdown",
+      "pinned_version": "3.11.4",
+      "metadata_version": "3.11.4",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "markupsafe",
+      "pinned_version": "3.0.4",
+      "metadata_version": "3.0.4",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "mcp",
+      "pinned_version": "1.30.0",
+      "metadata_version": "1.30.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "mistune",
+      "pinned_version": "3.4.0",
+      "metadata_version": "3.4.0",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "multidict",
+      "pinned_version": "7.2.1",
+      "metadata_version": "7.2.1",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "numpy",
+      "pinned_version": "2.2.6",
+      "metadata_version": "2.2.6",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "openai",
+      "pinned_version": "3.66.0",
+      "metadata_version": "3.66.0",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "opentelemetry-api",
+      "pinned_version": "1.46.1",
+      "metadata_version": "1.46.1",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "orjson",
+      "pinned_version": "3.13.0",
+      "metadata_version": "3.13.0",
+      "declared_license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-MPL-2.0"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "ormsgpack",
+      "pinned_version": "1.13.1",
+      "metadata_version": "1.13.1",
+      "declared_license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "packaging",
+      "pinned_version": "26.4",
+      "metadata_version": "26.4",
+      "declared_license": "Apache-2.0 OR BSD-2-Clause",
+      "license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pillow",
+      "pinned_version": "13.0.0",
+      "metadata_version": "13.0.0",
+      "declared_license": "MIT-CMU",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "primp",
+      "pinned_version": "2.0.2",
+      "metadata_version": "2.0.2",
+      "declared_license": "MIT License",
+      "license_files": [],
+      "metadata_available": true
+    },
+    {
+      "name": "propcache",
+      "pinned_version": "0.5.4",
+      "metadata_version": "0.5.4",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pyasn1-modules",
+      "pinned_version": "0.4.2",
+      "metadata_version": "0.4.2",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pyasn1",
+      "pinned_version": "0.6.5",
+      "metadata_version": "0.6.5",
+      "declared_license": "BSD-2-Clause",
+      "license_files": [
+        "LICENSE.rst"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pycparser",
+      "pinned_version": "3.12",
+      "metadata_version": "3.12",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pydantic-core",
+      "pinned_version": "2.50.5",
+      "metadata_version": "2.50.5",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pydantic-settings",
+      "pinned_version": "2.16.4",
+      "metadata_version": "2.16.4",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pydantic",
+      "pinned_version": "2.14.4",
+      "metadata_version": "2.14.4",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pyjwt",
+      "pinned_version": "2.15.1",
+      "metadata_version": "2.15.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE",
+        "AUTHORS.rst"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pypdf",
+      "pinned_version": "7.3.1",
+      "metadata_version": "7.3.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pypdfium2",
+      "pinned_version": "5.15.2",
+      "metadata_version": "5.15.2",
+      "declared_license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "license_files": [
+        "LICENSES/Apache-2.0.txt",
+        "LICENSES/BSD-3-Clause.txt",
+        "LICENSES/CC-BY-4.0.txt",
+        "BUILD_LICENSES/SHARED/Apache-2.0.txt",
+        "BUILD_LICENSES/abseil.txt",
+        "BUILD_LICENSES/agg23.txt",
+        "BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+        "BUILD_LICENSES/android/catapult.txt",
+        "BUILD_LICENSES/android/cpu_features.txt",
+        "BUILD_LICENSES/android/libunwind.txt",
+        "BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+        "BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+        "BUILD_LICENSES/dragonbox-Boost.txt",
+        "BUILD_LICENSES/fast_float.txt",
+        "BUILD_LICENSES/freetype.txt",
+        "BUILD_LICENSES/harfbuzz.txt",
+        "BUILD_LICENSES/highway.txt",
+        "BUILD_LICENSES/icu.txt",
+        "BUILD_LICENSES/lcms.txt",
+        "BUILD_LICENSES/libjpeg_turbo.ijg",
+        "BUILD_LICENSES/libjpeg_turbo.md",
+        "BUILD_LICENSES/libopenjpeg.txt",
+        "BUILD_LICENSES/libpng.txt",
+        "BUILD_LICENSES/libtiff.txt",
+        "BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+        "BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+        "BUILD_LICENSES/pbin_musl/musl.txt",
+        "BUILD_LICENSES/pdfium-binaries.txt",
+        "BUILD_LICENSES/pdfium.txt",
+        "BUILD_LICENSES/simdutf.txt",
+        "BUILD_LICENSES/v8_xfa/bigint.txt",
+        "BUILD_LICENSES/v8_xfa/fdlibm.txt",
+        "BUILD_LICENSES/v8_xfa/fp16.txt",
+        "BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+        "BUILD_LICENSES/v8_xfa/strongtalk.txt",
+        "BUILD_LICENSES/v8_xfa/v8.txt",
+        "BUILD_LICENSES/zlib.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "python-docx",
+      "pinned_version": "1.2.0",
+      "metadata_version": "1.2.0",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "python-dotenv",
+      "pinned_version": "1.2.4",
+      "metadata_version": "1.2.4",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "python-multipart",
+      "pinned_version": "0.0.34",
+      "metadata_version": "0.0.34",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "pyyaml",
+      "pinned_version": "6.0.4",
+      "metadata_version": "6.0.4",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "referencing",
+      "pinned_version": "0.37.0",
+      "metadata_version": "0.37.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "COPYING"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "regex",
+      "pinned_version": "2026.12.8",
+      "metadata_version": "2026.12.8",
+      "declared_license": "Apache-2.0 AND CNRI-Python",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "reportlab",
+      "pinned_version": "5.1.0",
+      "metadata_version": "5.1.0",
+      "declared_license": "OSI Approved :: BSD License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "requests-toolbelt",
+      "pinned_version": "1.0.0",
+      "metadata_version": "1.0.0",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE",
+        "AUTHORS.rst"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "requests",
+      "pinned_version": "2.34.2",
+      "metadata_version": "2.34.2",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "rpds-py",
+      "pinned_version": "2026.9.1",
+      "metadata_version": "2026.9.1",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "sniffio",
+      "pinned_version": "1.3.1",
+      "metadata_version": "1.3.1",
+      "declared_license": "OSI Approved :: MIT License; OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE",
+        "LICENSE.APACHE2",
+        "LICENSE.MIT"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "soupsieve",
+      "pinned_version": "4.1.4",
+      "metadata_version": "4.1.4",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "sqlalchemy",
+      "pinned_version": "2.1.10",
+      "metadata_version": "2.1.10",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE",
+        "AUTHORS"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "sse-starlette",
+      "pinned_version": "3.7.1",
+      "metadata_version": "3.7.1",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE",
+        "AUTHORS"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "starlette",
+      "pinned_version": "1.10.0",
+      "metadata_version": "1.10.0",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "tavily-python",
+      "pinned_version": "0.8.5",
+      "metadata_version": "0.8.5",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "tenacity",
+      "pinned_version": "9.1.4",
+      "metadata_version": "9.1.4",
+      "declared_license": "OSI Approved :: Apache Software License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "tiktoken",
+      "pinned_version": "0.11.0",
+      "metadata_version": "0.11.0",
+      "declared_license": "MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "truststore",
+      "pinned_version": "0.10.5",
+      "metadata_version": "0.10.5",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "typing-extensions",
+      "pinned_version": "4.16.0",
+      "metadata_version": "4.16.0",
+      "declared_license": "PSF-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "typing-inspection",
+      "pinned_version": "0.4.5",
+      "metadata_version": "0.4.5",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "urllib3",
+      "pinned_version": "2.8.0",
+      "metadata_version": "2.8.0",
+      "declared_license": "MIT",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "uuid-utils",
+      "pinned_version": "0.20.0",
+      "metadata_version": "0.20.0",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "uvicorn",
+      "pinned_version": "0.56.0",
+      "metadata_version": "0.56.0",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "websockets",
+      "pinned_version": "17.4",
+      "metadata_version": "17.4",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "win32-setctime",
+      "pinned_version": "1.2.1",
+      "metadata_version": "1.2.1",
+      "declared_license": "OSI Approved :: MIT License",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "xxhash",
+      "pinned_version": "4.1.0",
+      "metadata_version": "4.1.0",
+      "declared_license": "BSD-2-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "yarl",
+      "pinned_version": "1.25.1",
+      "metadata_version": "1.25.1",
+      "declared_license": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "metadata_available": true
+    },
+    {
+      "name": "zstandard",
+      "pinned_version": "0.26.0",
+      "metadata_version": "0.26.0",
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metadata_available": true
+    }
+  ]
+}

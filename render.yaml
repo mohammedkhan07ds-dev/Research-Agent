@@ -1,0 +1,59 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Render reads the Python version from .python-version.
+services:
+  - type: web
+    name: tz-orbit
+    runtime: python
+    plan: free
+    region: oregon
+    autoDeployTrigger: "off"
+    buildCommand: python -m pip install -r requirements-production.txt
+    startCommand: python run.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: ORBIT_AUTH_MODE
+        value: supabase
+      - key: ORBIT_ALLOW_GUESTS
+        value: "true"
+      - key: ORBIT_COOKIE_SECRET
+        generateValue: true
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: FAST_LLM
+        value: google_genai:gemini-3.5-flash-lite
+      - key: SMART_LLM
+        value: google_genai:gemini-3.5-flash-lite
+      - key: STRATEGIC_LLM
+        value: google_genai:gemini-3.5-flash-lite
+      - key: CONTEXT_FILTER
+        value: keyword
+      - key: RETRIEVER
+        value: tavily
+      - key: ORBIT_MAX_ACTIVE_RESEARCH
+        value: "1"
+      - key: ORBIT_MULTI_AGENT_SECTION_CONCURRENCY
+        value: "1"
+      - key: MAX_SCRAPER_WORKERS
+        value: "4"
+      - key: ORBIT_GUEST_RUNS_HOURLY
+        value: "4"
+      - key: ORBIT_GLOBAL_RUNS_HOURLY
+        value: "12"
+      - key: ORBIT_GLOBAL_ASSISTANT_HOURLY
+        value: "20"
+      - key: ORBIT_WORKER_MODEL_BUDGET
+        value: "65"
+      - key: ORBIT_WORKER_SEARCH_BUDGET
+        value: "70"
+      - key: LOG_TO_FILE
+        value: "false"

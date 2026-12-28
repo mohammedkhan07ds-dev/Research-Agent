@@ -1,0 +1,92 @@
+.orbit-launch {
+  color-scheme: light dark;
+  --launch-bg: light-dark(#edf4ff,#060c1b);
+  --launch-text: light-dark(#13213d,#eef5ff);
+  --launch-panel: light-dark(#ffffffaa,#132743b0);
+  --launch-border: light-dark(#7794be,#577aa3);
+  margin: 0;
+  background: var(--launch-bg);
+  color: var(--launch-text);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+.orbit-launch header, .orbit-launch footer, .orbit-launch nav {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;
+}
+.orbit-launch header, .orbit-launch footer { padding: 1rem clamp(1rem,5vw,5rem); justify-content: space-between; }
+.orbit-launch header img { width: 155px; display: block; }
+.orbit-launch a { color: inherit; text-underline-offset: .2em; }
+.orbit-launch :focus-visible { outline: 3px solid #508bf1; outline-offset: 4px; }
+.orbit-launch section:not(.launch-hero) { max-width: 70rem; margin: auto; padding: 2rem clamp(1rem,4vw,3rem); }
+.orbit-launch .launch-hero {
+  min-height: 45vh; display: grid; align-content: center; justify-items: center;
+  text-align: center; padding: 4rem 1rem;
+  background: radial-gradient(ellipse at 50% 130%, #81c9f6 0%, transparent 54%),
+    radial-gradient(circle at 25% 20%, #83a7d9 1px, transparent 2px) 0 0 / 137px 113px;
+}
+.orbit-launch h1 { font-size: clamp(2.25rem,7vw,5rem); margin: 0; line-height: 1.04; }
+.orbit-launch .launch-subtitle { font-size: clamp(1.2rem,3vw,2rem); }
+.orbit-launch .launch-hero p { max-width: 48rem; }
+.orbit-launch .launch-action, .orbit-launch article, .orbit-launch details {
+  background: var(--launch-panel); border: 1px solid var(--launch-border);
+  border-radius: 1rem; padding: 1rem;
+}
+.orbit-launch .launch-action { display: inline-block; margin: .25rem; }
+.orbit-launch .launch-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: 1rem; }
+.orbit-launch details { margin: .5rem 0; }
+.orbit-segmented {
+  padding: .2rem;
+  border: 1px solid #7e9bc966;
+  border-radius: 2rem;
+  background: #6380ae20;
+}
+.orbit-segmented .nav-link { border-radius: inherit; transition: background-color .2s, box-shadow .2s; }
+.orbit-segmented .nav-link.active { background: #648ed848; box-shadow: inset 0 0 0 1px #6397e866; }
+.orbit-segmented .nav-link:focus-visible { outline: 2px solid #508bf1; outline-offset: 2px; }
+.research-stage .completion-actions > button {
+  min-height: 46px;
+  border-radius: 12px;
+  max-width: 100%;
+  padding: .65rem 1rem;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.brief-menu { overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #88a4ce #122441; }
+.brief-menu .brief-option:disabled { opacity: .5; cursor: not-allowed; }
+html[data-theme="light"] .brief-menu {
+  border-color: #7186ac;
+  background: linear-gradient(145deg,#23395a,#142440);
+  color: #eff4ff;
+}
+html[data-theme="light"] .brief-menu .brief-option { color: #eff4ff; }
+html[data-theme="light"] .brief-menu .brief-option-detail { color: #c4d3ee; }
+#completion-troubleshooting { margin-block: .5rem; font-size: .75rem; }
+#completion-troubleshooting code { overflow-wrap: anywhere; }
+.completion-actions > button[hidden] { display: none; }
+.completion-actions > button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.completion-card[data-outcome="partial"] #retry-research-btn { order: -2; }
+.completion-card[data-outcome="partial"] #view-report-btn { order: -1; }
+.completion-card[data-outcome="complete"] #view-report-btn { order: -1; }
+.completion-actions #new-research-btn { order: 1; }
+.orbit-account-dialog .orbit-profile-cover {
+  padding: 1rem;
+  margin-block: 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 1rem;
+  background: radial-gradient(ellipse at 75% 120%, #5484cc55, transparent 70%), var(--surface-raised);
+}
+.orbit-account-dialog .orbit-profile-avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface-raised);
+  border: 1px solid var(--glass-border);
+}
+.orbit-account-dialog .orbit-profile-cover button { margin-inline-end: .5rem; }
+.orbit-account-dialog dd { margin: 0 0 .5rem; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  .orbit-segmented .nav-link { transition: none; }
+}

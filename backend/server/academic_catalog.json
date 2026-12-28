@@ -1,0 +1,303 @@
+{
+  "groups": [
+    {
+      "name": "Engineering and Technology",
+      "departments": [
+        {
+          "name": "Computer Science and Engineering",
+          "short": "CSE",
+          "subjects": [
+            "Algorithms",
+            "Software Engineering",
+            "Cybersecurity",
+            "Computer Networks",
+            "Databases"
+          ]
+        },
+        {
+          "name": "Artificial Intelligence and Machine Learning",
+          "short": "AI & ML",
+          "subjects": [
+            "Machine Learning",
+            "Deep Learning",
+            "Natural Language Processing",
+            "Computer Vision",
+            "AI Ethics"
+          ]
+        },
+        {
+          "name": "Information Technology",
+          "short": "IT",
+          "subjects": [
+            "Cloud Computing",
+            "Information Systems",
+            "Data Analytics",
+            "IT Governance"
+          ]
+        },
+        {
+          "name": "Electronics and Communication Engineering",
+          "short": "ECE",
+          "subjects": [
+            "Signal Processing",
+            "Wireless Communication",
+            "Embedded Systems",
+            "VLSI"
+          ]
+        },
+        {
+          "name": "Electrical Engineering",
+          "short": "EE",
+          "subjects": [
+            "Power Systems",
+            "Control Systems",
+            "Renewable Energy",
+            "Power Electronics"
+          ]
+        },
+        {
+          "name": "Mechanical Engineering",
+          "short": "ME",
+          "subjects": [
+            "Thermodynamics",
+            "Robotics",
+            "Manufacturing",
+            "Fluid Mechanics"
+          ]
+        },
+        {
+          "name": "Civil Engineering",
+          "short": "CE",
+          "subjects": [
+            "Structural Engineering",
+            "Transportation",
+            "Geotechnical Engineering",
+            "Environmental Engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Science and Mathematics",
+      "departments": [
+        {
+          "name": "Mathematics",
+          "short": "Math",
+          "subjects": [
+            "Applied Mathematics",
+            "Calculus",
+            "Linear Algebra",
+            "Optimization"
+          ]
+        },
+        {
+          "name": "Statistics",
+          "short": "Statistics",
+          "subjects": [
+            "Probability",
+            "Statistical Inference",
+            "Biostatistics",
+            "Data Analysis"
+          ]
+        },
+        {
+          "name": "Physics",
+          "short": "Physics",
+          "subjects": [
+            "Quantum Physics",
+            "Condensed Matter",
+            "Astrophysics",
+            "Optics"
+          ]
+        },
+        {
+          "name": "Chemistry",
+          "short": "Chemistry",
+          "subjects": [
+            "Organic Chemistry",
+            "Inorganic Chemistry",
+            "Physical Chemistry",
+            "Materials Chemistry"
+          ]
+        },
+        {
+          "name": "Life Sciences",
+          "short": "Life Sci",
+          "subjects": [
+            "Genetics",
+            "Microbiology",
+            "Ecology",
+            "Molecular Biology"
+          ]
+        },
+        {
+          "name": "Biotechnology",
+          "short": "Biotech",
+          "subjects": [
+            "Bioinformatics",
+            "Bioprocess Engineering",
+            "Genetic Engineering",
+            "Biomedical Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business and Management",
+      "departments": [
+        {
+          "name": "Business Administration",
+          "short": "Business",
+          "subjects": [
+            "Strategy",
+            "Operations Management",
+            "Entrepreneurship",
+            "Organizational Behavior"
+          ]
+        },
+        {
+          "name": "Finance",
+          "short": "Finance",
+          "subjects": [
+            "Corporate Finance",
+            "Investment Analysis",
+            "Financial Markets",
+            "Risk Management"
+          ]
+        },
+        {
+          "name": "Marketing",
+          "short": "Marketing",
+          "subjects": [
+            "Consumer Behavior",
+            "Digital Marketing",
+            "Brand Management",
+            "Market Research"
+          ]
+        },
+        {
+          "name": "Human Resource Management",
+          "short": "HRM",
+          "subjects": [
+            "Talent Management",
+            "Organizational Development",
+            "Employee Relations",
+            "Workforce Planning"
+          ]
+        },
+        {
+          "name": "Economics",
+          "short": "Economics",
+          "subjects": [
+            "Microeconomics",
+            "Macroeconomics",
+            "Econometrics",
+            "Development Economics"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Humanities and Education",
+      "departments": [
+        {
+          "name": "Education",
+          "short": "Education",
+          "subjects": [
+            "Pedagogy",
+            "Curriculum Design",
+            "Educational Technology",
+            "Assessment"
+          ]
+        },
+        {
+          "name": "Psychology",
+          "short": "Psychology",
+          "subjects": [
+            "Cognitive Psychology",
+            "Developmental Psychology",
+            "Social Psychology",
+            "Research Methods"
+          ]
+        },
+        {
+          "name": "Sociology",
+          "short": "Sociology",
+          "subjects": [
+            "Social Theory",
+            "Social Inequality",
+            "Cultural Studies",
+            "Social Research"
+          ]
+        },
+        {
+          "name": "Languages and Literature",
+          "short": "Literature",
+          "subjects": [
+            "Linguistics",
+            "Comparative Literature",
+            "Literary Theory",
+            "Language Education"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "departments": [
+        {
+          "name": "General Research",
+          "short": "General",
+          "subjects": []
+        },
+        {
+          "name": "Interdisciplinary Research",
+          "short": "Interdisciplinary",
+          "subjects": [
+            "Research Methods",
+            "Sustainability",
+            "Science and Society",
+            "Interdisciplinary Studies"
+          ]
+        },
+        {
+          "name": "Custom Department",
+          "short": "Custom",
+          "subjects": []
+        }
+      ]
+    }
+  ],
+  "legacy": {
+    "Mathematics and Statistics": [
+      "Applied Mathematics",
+      "Probability",
+      "Statistical Inference",
+      "Optimization"
+    ],
+    "Biotechnology and Life Sciences": [
+      "Genetics",
+      "Microbiology",
+      "Bioinformatics",
+      "Molecular Biology"
+    ],
+    "Business and Management": [
+      "Strategy",
+      "Marketing",
+      "Organizational Behavior",
+      "Operations Management"
+    ],
+    "Humanities and Social Sciences": [
+      "History",
+      "Sociology",
+      "Psychology",
+      "Political Science",
+      "Philosophy"
+    ],
+    "General and interdisciplinary research": [
+      "Interdisciplinary Studies",
+      "Research Methods",
+      "Sustainability"
+    ]
+  }
+}
