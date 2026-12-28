@@ -59,7 +59,7 @@ loguru==0.8.0
 lxml==6.2.1
 markdown==3.11.4
 markupsafe==3.0.4
-mcp==1.30.0
+mcp==2.4.1
 mistune==3.4.0
 multidict==7.2.1
 numpy==2.2.6
