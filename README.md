@@ -60,9 +60,6 @@ Follow the [deployment guide](docs/deployment/DEPLOYMENT.md) for the GitHub rele
 
 ## Compatibility and attribution
 
-TZ Orbit builds on [GPT Researcher](https://github.com/assafelovic/gpt-researcher), created by Assaf Elovic and upstream contributors. The `gpt_researcher` Python import and `gpt-researcher` distribution name are retained for compatibility. Earlier workspace integrations can continue to use the aliases documented in the [operator guide](docs/setup/ORBIT_ADMIN.md).
-
-The repository includes the upstream [Apache License 2.0](LICENSE) and [third-party frontend notices](frontend/vendor). The [upstream documentation](https://docs.gptr.dev/) covers engine integrations and command-line usage.
 
 See the [TZ Orbit changelog](docs/CHANGELOG.md), [attribution](docs/security/ATTRIBUTION.md) and [repository cleanup report](docs/deployment/REPOSITORY_CLEANUP_REPORT.md).
 # Research-Agent
